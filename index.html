@@ -1420,7 +1420,7 @@
         <div>
           <p class="setup-eyebrow">QUẢN LÝ VẬN HÀNH · TRUNG CẤP</p>
           <h1>Ôn tập &amp; Thi thử Lý thuyết</h1>
-          <p class="setup-sub">558 câu hỏi chuẩn · 16 học phần · Chạy 100% Offline</p>
+          <p class="setup-sub">558 câu hỏi chuẩn · 16 học phần · Tự động lưu tiến độ trên máy</p>
         </div>
       </div>
 
@@ -1613,7 +1613,7 @@
 
     <footer class="setup-footer">
       <span>Tác giả: <strong>Minh Tùng-Đức Anh-Gia Long:Ba Chang Linh Ngu Lam</strong></span>
-      <span class="offline-pill">● Chạy 100% Offline · Không cần mạng</span>
+      <span class="offline-pill">● Bài làm &amp; kết quả chỉ lưu riêng trên thiết bị của bạn</span>
     </footer>
   </div>
 
@@ -3023,6 +3023,9 @@
     syncSetupUI();
     updateResumePanel();
     renderHistory();
+    if (location.protocol === 'https:' && 'serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
   </script>
 </body>
 </html>
