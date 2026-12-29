@@ -1,4 +1,4 @@
-const CACHE_NAME = 'qlvh-tc-558-v2';
+const CACHE_NAME = 'qlvh-tc-558-v3';
 const ASSETS = ['./', './index.html'];
 
 self.addEventListener('install', event => {
